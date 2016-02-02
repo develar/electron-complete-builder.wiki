@@ -2,6 +2,8 @@ Travis and AppVeyor support publishing artifacts. But it requires additional con
 
 `electron-complete-builder` allows you to just add `GH_TOKEN` environment variable and that's all.
 
+Currently, only GitHub Releases is supported.
+
 `publish` option values:
 
 | Value          |  Description            
